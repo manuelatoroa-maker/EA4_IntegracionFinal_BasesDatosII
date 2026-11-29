@@ -1,0 +1,25 @@
+PRUEBAS DE CALIDAD DE DATOS
+
+1. Verificación de clientes duplicados
+Resultado: No se encontraron registros duplicados en la tabla stg_cliente.
+
+2. Verificación de valores nulos en clientes
+Resultado: No se encontraron valores nulos en el campo Nombre_Cliente.
+
+3. Verificación de productos sin categoría
+Resultado: No se encontraron registros con categoría nula en la tabla stg_producto.
+
+4. Verificación de pedidos sin fecha
+Resultado: No se encontraron registros con Fecha_Pedido nula en la tabla stg_pedido.
+
+5. Validación de migración de clientes
+Resultado: Se verificó la migración de 36 registros en stg_cliente.
+
+6. Validación de migración de productos
+Resultado: Se verificó la migración de 276 registros en stg_producto.
+
+7. Validación de migración de pedidos
+Resultado: Se verificó la migración de 115 registros en stg_pedido.
+
+Conclusión:
+Las pruebas realizadas permiten verificar la calidad e integridad de los datos almacenados en la base de datos Staging. No se identificaron registros duplicados ni valores nulos en los campos evaluados, y se confirmó la correcta migración de clientes, productos y pedidos.
