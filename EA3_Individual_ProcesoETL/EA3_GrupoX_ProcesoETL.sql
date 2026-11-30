@@ -1,0 +1,10 @@
+--Creación de jardineria_datamart.
+--Creación de DimCliente.
+--Creación de DimProducto.
+--Creación de DimTiempo.
+--Creación de FactVentas.
+--INSERT de DimCliente.
+--INSERT de DimProducto.
+--INSERT de DimTiempo.
+--INSERT de FactVentas.
+--Consultas analíticas.
