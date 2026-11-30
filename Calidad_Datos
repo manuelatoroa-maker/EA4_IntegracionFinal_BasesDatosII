@@ -1,1 +1,11 @@
+Esta carpeta contiene las pruebas de calidad de datos realizadas sobre la base de datos Staging.
 
+Contenido:
+
+- Clientes duplicados.
+- Valores nulos en clientes.
+- Productos sin categoría.
+- Pedidos sin fecha.
+- Validación de migración de clientes.
+- Validación de migración de productos.
+- Validación de migración de pedidos.
